@@ -1,0 +1,6 @@
+interface:
+  display_name: "Diagnosing Bugs"
+  short_description: "Reproduce and fix bugs with secret-safe evidence."
+  default_prompt: "Use $diagnosing-bugs to build a safe reproduction loop and find the root cause."
+policy:
+  allow_implicit_invocation: true

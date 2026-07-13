@@ -1,0 +1,6 @@
+interface:
+  display_name: "Grill With Docs"
+  short_description: "Stress-test a plan and prepare approved docs."
+  default_prompt: "Use $grill-with-docs to sharpen this design and propose durable documentation."
+policy:
+  allow_implicit_invocation: false

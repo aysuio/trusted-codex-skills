@@ -1,0 +1,6 @@
+interface:
+  display_name: "Secure Handoff"
+  short_description: "Create a redacted handoff for a fresh session."
+  default_prompt: "Use $handoff to prepare a secure continuation document for the next session."
+policy:
+  allow_implicit_invocation: false
